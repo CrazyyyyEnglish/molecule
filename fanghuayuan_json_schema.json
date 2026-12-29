@@ -1,0 +1,29 @@
+
+{
+  "paper_id": "string",
+  "formulations": [
+    {
+      "group_name": "string (如 Base, Optimized, Control, 或具体的配方简写)",
+      "electrolyte": {
+        "salts": [{"name": "string", "concentration": "string"}],
+        "solvents": [{"name": "string", "ratio": "string"}],
+        "additives": [{"name": "string", "amount": "string"}]
+      },
+      "configuration": {
+        "cathode": "string",
+        "anode": "string (如 Cu@METAL 或 Lithium Metal Anode)",
+        "cell_type": "string"
+      },
+      "testing_conditions": {
+        "c_rate": "string"
+      },
+      "performance": {
+        "average_CE_percent": "number or null",
+        "initial_CE_percent": "number or null",
+        "cycle_life": "number or null",
+        "capacity_retention_percent": "number or null",
+        "overpotential_mV": "number or null"
+      }
+    }
+  ]
+}

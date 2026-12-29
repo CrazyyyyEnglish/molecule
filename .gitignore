@@ -1,0 +1,41 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.idea/
+.vscode/
+.venv/
+venv/
+
+# Local credentials
+.env
+.env.*
+!.env.example
+/env.sh
+
+# Local research material and generated outputs
+/data/
+/data_fang/
+/data_fang_output/
+*.pdf
+*.pdf.part
+!/samples/
+!/samples/real_papers/
+!/samples/real_papers/*.pdf
+*.log
+logs/
+outputs/
+tmp/
+temp/
+
+# Local spreadsheets and extracted research datasets
+/中间段补全数据.xlsx
+/fanghuayuan.json
+/fanghuayuan_new.json
+/selected_target_electrolytes*.json
+/metal_coating_analysis_*.json
+
+# Existing local install log
+/=2.0
+bamboo/
