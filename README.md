@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Molecule Navigator
 
 Molecule Navigator 用于从锂电池相关论文 PDF 中整理电解液配方、组分、比例和来源证据，并将结果保存为 JSON。推荐使用 `literature_extractor.py`。该入口在本机提取 PDF 文本，再调用 OpenAI-compatible Chat Completions API。
@@ -100,3 +101,7 @@ python score.py --input path/to/formulations.json --target-selection --output se
 ## 许可证与数据
 
 代码以 MIT License 发布，详见 `LICENSE`。论文 PDF 仍按其各自的原始许可管理。MIT License 不授予论文、数据集或第三方模型的使用权。
+=======
+# molecule
+用于从锂电池相关论文 PDF 中整理电解液配方、组分、比例和来源证据，并将结果保存为 JSON。
+>>>>>>> 70b2da09b75f303e99f62c1a75dd7625e7029d13
